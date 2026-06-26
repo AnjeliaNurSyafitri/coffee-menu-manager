@@ -1,0 +1,48 @@
+body {
+  background: linear-gradient(
+    135deg,
+    #f8f5f2,
+    #e8ddd4
+  );
+  min-height: 100vh;
+}
+
+.title {
+  color: #5c4033;
+}
+
+.form-card {
+  border: none;
+  border-radius: 20px;
+}
+
+.menu-card {
+  border: none;
+  border-radius: 20px;
+}
+
+.coffee-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.coffee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6f4e37;
+}
+
+.btn {
+  cursor: pointer;
+}

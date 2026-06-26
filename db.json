@@ -1,0 +1,53 @@
+{
+  "coffees": [
+    {
+      "name": "Latte",
+      "price": "23000",
+      "category": "Milk Coffee",
+      "description": "Minuman kopi khas Italia yang didominasi oleh susu panas dengan lapisan busa tipis di atasnya",
+      "image": "https://d1r9hss9q19p18.cloudfront.net/uploads/2015/07/shutterstock_223511062.jpg",
+      "id": "1"
+    },
+    {
+      "name": "Cappucino",
+      "price": "15000",
+      "category": "Milk Coffee",
+      "description": "Kopi khas Italia dengan rasa kuat dan tekstur creamy",
+      "image": "https://rricoid-assets.obs.ap-southeast-4.myhuaweicloud.com/berita/Meulaboh/o/1748144221077-photo-hot-cappuccino_900368-116/yxwpo0vytjdl46d.jpeg",
+      "id": "2"
+    },
+    {
+      "name": "Earl Grey",
+      "price": "18000",
+      "category": "Non Coffee",
+      "description": "Teh hitam khas Inggris dengan aroma wangi buah citrus",
+      "image": "https://static.promediateknologi.id/crop/0x0:0x0/0x0/webp/photo/p2/149/2025/10/07/IMG_20251006_221416-2333590589.jpg",
+      "id": "3"
+    },
+    {
+      "name": "Choco Hazelnut",
+      "price": "28000",
+      "category": "Non Coffee",
+      "description": "Kombinasi susu cokelat dengan sirup kacang hazelnut yang gurih dan wangi",
+      "image": "https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480_1_5x/img/recipe/ras/Assets/9E8EAC8B-698D-4901-AD53-43E85D1339CA/Derivates/71B52DD3-DB56-4BE3-816E-4A8588268F1E.jpg",
+      "id": "4"
+    },
+    {
+      "name": "Macchiato",
+      "price": "30000",
+      "category": "Espresso",
+      "description": "Minuman kopi espresso yang diberi sedikit (setitik) foam susu di atasnya",
+      "image": "https://images.immediate.co.uk/production/volatile/sites/2/2021/11/Macchiato-4cea4fd.png?quality=90&resize=708,643",
+      "id": "5"
+    },
+    {
+      "name": "Butterscotch",
+      "price": "20000",
+      "category": "Milk Coffee",
+      "description": "Minuman kopi perpaduan espresso yang kuat, susu segar yang creamy, dan sirup butterscotch",
+      "image": "https://richcreme.com/wp-content/uploads/2025/06/Header-15.webp",
+      "id": "6"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
